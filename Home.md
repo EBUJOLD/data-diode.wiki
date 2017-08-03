@@ -9,7 +9,7 @@ I used [Dyode](https://github.com/wavestone-cdt/dyode) software.
 ***
 The steps I took to make this work:
 
-1. Create a working bi-directional network using two media converters, fiber cable and ethernet cables. See [Hardware](hardware.md) for the shopping list. Test with ping.
-2. Set a static IP, and static ARP. This prevents the machines from attempting to handshake. 
-3. Download and configure Dyode
-4. Disconnect TX cable from lowside and plug it into the carrier signal box.
+1. Create a working bi-directional network using two media converters, fiber cable and ethernet cables. See [Hardware](Hardware) for the shopping list. Test with ping.
+2. Set a static IP, and static ARP. This prevents the machines from attempting to handshake. See [Network Configuration](Network-Configuration)
+3. Download and configure Dyode. See [Software](Software)
+4. Disconnect TX cable from lowside and plug it into the carrier signal box. See [Hardware](Hardware)
