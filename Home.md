@@ -1,7 +1,16 @@
 Welcome to the data-diode wiki!
 
-My data diode setup sends information from a secure machine (highside), to an unsecure server (lowside). The goal was  to send data files easily to a user accessible server without allowing unsecure communication on highside.
+My data diode setup sends information from a secure machine (highside), to an unsecure server (lowside). The goal was  to send data files easily to a user accessible server without allowing unsecure communication on highside. This project can be reproduced for low to high communication.
 
 I based my project on [these instructions](https://www.sans.org/reading-room/whitepapers/firewalls/tactical-data-diodes-industrial-automation-control-systems-36057), but found they were missing some layman information and not suitable for a linux operation (it's based on windows).
 
 I used [Dyode](https://github.com/wavestone-cdt/dyode) software.
+
+***
+The steps I took to make this work:
+
+1. Create a working bi-directional network using two media converters, fiber cable and ethernet cables. See [Hardware](hardware.md) for the shopping list. Test with ping.
+3. Set a static IP, static ARP
+3. Download and configure Dyode
+
+Disconnect TX cable from lowside and plug it into the carrier signal box.
