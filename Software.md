@@ -4,4 +4,6 @@ X on highside
 
 Y on lowside
 
-For troubleshooting we used [WireShark LINK]() on both machines to monitor transmission and requests. 
+## WireShark
+
+This is optional, but we found that using [WireShark LINK]() helped us immensely with troubleshooting. 
