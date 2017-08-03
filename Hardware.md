@@ -16,7 +16,7 @@ Any ethernet cable should work.
 
 ***
 
-The purpose of the carrier signal is to trick the lowside machine into believing there is a functioning connection. Highside doesn't care, it will send data regardless of a connection.
+The purpose of this hardware configuration is to convince the lowside machine that there *is* a functioning connection, so it will listen properly. While highside receives the carrier signal, it sends a "connected!" packet to lowside.
 
 ***
 
