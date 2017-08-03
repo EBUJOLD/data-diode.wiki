@@ -14,3 +14,7 @@ I chose these media converters because they have the ability to turn LFP (link f
 One set of fiber optic cables
 
 Two Ethernet cables
+
+![block diagram](images/data-diode-diagram.jpeg)
+
+![setup](images/testsetup.jpg)
