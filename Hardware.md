@@ -2,7 +2,7 @@
 
 Build a functional two-way network, using two of your media converters and test the software before disconnecting. 
 
-One-way hardware configuration should be your last step as this will make troubleshooting easier. 
+To ease troubleshooting pains, one-way hardware configuration should be your last step.
 
 ***
 
