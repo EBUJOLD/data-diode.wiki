@@ -1,6 +1,14 @@
-ARP
+##Static IP address
 
-You need to set a static ARP:
+WHAT IS IP, WHY SET IT
+
+Set static IP addresses for each of your machines.
+
+##Static ARP
+
+WHAT IS ARP, WHY SET IT
+
+Set a static ARP:
 
 `arp -s [IP ADDR] [MAC ADDR]`
 
