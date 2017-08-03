@@ -8,11 +8,15 @@
 
 ***
 
-I chose these media converters because they have the ability to turn LFP (link fault pass) **OFF**. LFP is a way for the hardware to error check the connections.
+I chose these media converters because they have the ability to turn LFP (link fault pass) **OFF**. LFP is a way for the hardware to error check the connections. 
 
 The fiber optic cables I used have a clamshell holding the TX/RX cables together. This easily snaps off.
 
 Any ethernet cable should work.
+
+***
+
+The purpose of the carrier signal is to trick the lowside machine into believing there is a functioning connection. Highside doesn't care, it will send data regardless of a connection.
 
 ***
 
