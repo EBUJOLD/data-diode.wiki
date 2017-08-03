@@ -1,5 +1,11 @@
 # Hardware
 
+Build a functional two-way network, using two of your media converters and test the software before disconnecting. 
+
+One-way hardware configuration should be your last step as this will make troubleshooting easier. 
+
+***
+
 | Item  |   Amazon Link    | Qty |
 | -------- |:-------------:|:-----:|
 | Ethernet Cables | [Amazon](https://www.amazon.com/Cable-Matters-160021-Snagless-Ethernet/dp/B00E5I7VJG/ref=sr_1_3?s=electronics&ie=UTF8&qid=1501779502&sr=1-3&keywords=ethernet+cables) | 2 |
