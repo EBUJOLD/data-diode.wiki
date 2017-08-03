@@ -7,12 +7,13 @@
 | TP Link Multi-mode Media Converters (Model: MC100CM) | [Amazon](https://www.amazon.com/gp/product/B0034CMZIG/ref=od_aui_detailpages00?ie=UTF8&psc=1)      |    3 |
 
 ***
-
-I chose these media converters because they have the ability to turn LFP (link fault pass) **OFF**. LFP is a way for the hardware to error check the connections. 
+Any ethernet cable should work.
 
 The fiber optic cables I used have a clamshell holding the TX/RX cables together. This easily snaps off.
 
-Any ethernet cable should work.
+I chose these media converters because they have the ability to turn LFP [(link fault pass)](http://www.e1-converter.com/TechnicalSupport/link_fault_pass_through.html) **OFF**. LFP is a way for the hardware to error check the connections. 
+
+TP Link [recommended](http://www.tp-link.com/us/faq-1135.html) **FORCE** instead of auto because the communication is between two media converters. 
 
 ***
 
