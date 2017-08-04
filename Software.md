@@ -2,6 +2,11 @@
 
 This is optional, but we found that using [WireShark LINK]() helped us immensely with troubleshooting. 
 
+Somethings that stood out when using WireShark: 
+* We improperly configured our ARP initially and we could see those requests.
+* We could see the difference between fully connected communication and unidirectional communication
+* We could verify one-way communication between machines
+
 # DYODE
 
 I used the code and setup information provided on [https://github.com/wavestone-cdt/dyode](https://github.com/wavestone-cdt/dyode). 
