@@ -13,3 +13,11 @@ Network routing maps IP addresses to MAC addresses, in a normal network switches
 Set a permanent static ARP on both machines:
 
 [Use the second method on this page.](http://xmodulo.com/how-to-add-or-remove-static-arp-entry-on-linux.html)
+
+Check the status of your ARP:
+
+`arp -a -n`
+
+and you should see something like:
+
+`? (10.0.0.2) at 00:0c:29:c0:94:bf [ether] PERM on eth0`
