@@ -39,6 +39,8 @@ Launch on lowside
 
 # To Make Compatible with Python 2.6
 
+DYODE runs on Python 2.7
+
 change {:123} to {0:123}
 
 BEFORE
