@@ -1,1 +1,1 @@
-start
+Before sending large files, test the connection with smaller files.
