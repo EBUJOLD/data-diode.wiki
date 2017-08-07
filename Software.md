@@ -25,24 +25,29 @@ Then, the following modules:
 * YAML
 * asyncore
 
+## Config File
+
 ### On Highside Only
-Create a folder HERE called inbox.
 
 Launch on highside
 `python dyode_in.py`
 
 ### On Lowside Only
-Create a folder HERE called outbox.
 
 Launch on lowside
 `python dyode_out.py`
 
-# To Make Compatible with Python 2.6
+# Code Changes Made
 
-DYODE runs on Python 2.7
+In `dyode.py` on lowside, make the following changes:
+* On line 55: We changed the IP address to our highside address
+* On line 55: We changed eth1 to our ethernet adapter ID (eth0)
+* On line 107: We changed the IP address to our lowside IP address
 
-change {:123} to {0:123}
+To make compatible with Python 2.6 we also changed:
+* On line 106: Change {:0.0F} to {0:0.0F}
 
-BEFORE
 
-AFTER
+In `dyode.py` on highside, make the following changes:
+
+* On line X: Change {:123} to {0:123}
