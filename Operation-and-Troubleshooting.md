@@ -1,3 +1,15 @@
+> NOTE: DYODE sends from `inbox` to `outbox`.
+
+### On Highside Only
+
+Launch on highside
+`python dyode_in.py`
+
+### On Lowside Only
+
+Launch on lowside
+`python dyode_out.py`
+
 
 ## Troubleshooting
 
