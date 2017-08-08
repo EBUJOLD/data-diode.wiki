@@ -16,6 +16,7 @@ I used the code and setup information provided on [https://github.com/wavestone-
 > NOTE: DYODE sends from `inbox` and receives in `outbox`. You could probably change the code to make it more intuitive, we did not.
 
 ### Install the following on both machines:
+> Files provided on code page of this repository. This was to prevent connecting highside to the internet.
 
 * udpcast, which is the tool used to transfer files through the diode
 * Python 2
@@ -28,6 +29,8 @@ Then, the following modules:
 * asyncore
 
 ## Config File
+> Config file is provided on code page of this repository
+
 We copied the contents of `dyode-master` into `usr/local/diode` directory. (User preference)
 
 Edit the `config.yaml` which lives in `usr/local/diode`. Do this identically on both machines.
@@ -56,12 +59,13 @@ in: [SENDING FOLDER PATH]
 
 
 # Code Changes Made
+> Modified code is provided on code page of this repository
 
 In `dyode.py` on both machines, make the following changes:
 * On line 55: We changed the IP address to our highside address 
-* On line 55: We changed eth1 to our ethernet adapter ID (eth0)
+* On line 55: We changed eth1 to our highside ethernet adapter ID (eth3)
 * On line 107: We changed the IP addresses to our lowside IP address
-* On line 109: We changed eth1 to our ethernet adapter ID (eth0)
+* On line 109: We changed eth1 to our lowside ethernet adapter ID (eth0)
 
 To make compatible with Python 2.6:
 * On line 106: Change {:0.0F} to {0:0.0F}
