@@ -69,3 +69,19 @@ In `dyode.py` on both machines, make the following changes:
 
 To make compatible with Python 2.6:
 * On line 106: Change {:0.0F} to {0:0.0F}
+
+# Forward Error Correction
+We were sending massive files so to prevent four hour file transfers we decreased the amount of forward error correction. If you do not have to send gigantic files, and you are using our modified `dyode.py` code, revert code to original.
+
+``` 
+//Original Code
+//line 101
+command = 'udp-sender --async --fec 8x16/64 --max-bitrate ' \
+```
+
+```
+// Modified Code
+// line 
+// Sends twice as much data, four times as fast, with half the error checking!
+command = 'udp-sender --async --fec 8x8/128 --max-bitrate ' \
+```
