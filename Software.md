@@ -75,13 +75,13 @@ We were sending massive files so to prevent four hour file transfers we decrease
 
 ``` 
 //Original Code
-//line 101
+//Line 101
 command = 'udp-sender --async --fec 8x16/64 --max-bitrate ' \
 ```
 
 ```
 // Modified Code
-// line 
-// Sends twice as much data, four times as fast, with half the error checking!
-command = 'udp-sender --async --fec 8x8/128 --max-bitrate ' \
+// Line 101
+// Sends four times as much data, four times as fast, with half the error checking!
+command = 'udp-sender --async --fec 8x8/256 --max-bitrate ' \
 ```
