@@ -5,10 +5,6 @@
 Launch on highside
 `python dyode_in.py`
 
-For convenience we set a shortcut command `diode`
-
-See bash script in code section of repository.
-
 ### On Lowside Only
 
 Launch on lowside
