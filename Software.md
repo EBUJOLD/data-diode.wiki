@@ -13,6 +13,8 @@ I used the code and setup information provided on [https://github.com/wavestone-
 
 **Most of the following information is taken directly from their github.**
 
+> NOTE: DYODE sends from `inbox` and receives in `outbox`. You could probably change the code to make it more intuitive, we did not.
+
 ### Install the following on both machines:
 
 * udpcast, which is the tool used to transfer files through the diode
@@ -26,9 +28,9 @@ Then, the following modules:
 * asyncore
 
 ## Config File
-copied contents of `dyode-master` into `usr/local/diode` directory. (User preference)
+We copied the contents of `dyode-master` into `usr/local/diode` directory. (User preference)
 
-Edit the `config.yaml` which lives in `usr/local/diode`. 
+Edit the `config.yaml` which lives in `usr/local/diode`. Do this identically on both machines.
 
 ```
 config_name: "Data Diode"
@@ -47,32 +49,19 @@ modules:
 "Data Sender"
 type: folder
 port: 9600
-out: RECEIVING FOLDER PATH
-in: SENDING FOLDER PATH
+out: [RECEIVING FOLDER PATH]
+in: [SENDING FOLDER PATH]
 
 ```
 
-### On Highside Only
-
-Launch on highside
-`python dyode_in.py`
-
-### On Lowside Only
-
-Launch on lowside
-`python dyode_out.py`
 
 # Code Changes Made
 
-In `dyode.py` on lowside, make the following changes:
-* On line 55: We changed the IP address to our highside address
+In `dyode.py` on both machines, make the following changes:
+* On line 55: We changed the IP address to our highside address 
 * On line 55: We changed eth1 to our ethernet adapter ID (eth0)
-* On line 107: We changed the IP address to our lowside IP address
+* On line 107: We changed the IP addresses to our lowside IP address
+* On line 109: We changed eth1 to our ethernet adapter ID (eth0)
 
-To make compatible with Python 2.6 we also changed:
+To make compatible with Python 2.6:
 * On line 106: Change {:0.0F} to {0:0.0F}
-
-
-In `dyode.py` on highside, make the following changes:
-
-* On line X: Change {:123} to {0:123}
