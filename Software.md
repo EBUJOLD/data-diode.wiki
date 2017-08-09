@@ -16,7 +16,7 @@ I used the code and setup information provided on [https://github.com/wavestone-
 > NOTE: DYODE sends from `inbox` and receives in `outbox`. You could probably change the code to make it more intuitive, we did not.
 
 ### Install the following on both machines:
-> Files provided on code page of this repository. This was to prevent connecting highside to the internet.
+> Files provided on code page of this repository under required packages. This was to prevent connecting highside to the internet.
 
 * udpcast, which is the tool used to transfer files through the diode
 * Python 2
