@@ -18,6 +18,8 @@ I used the code and setup information provided on [https://github.com/wavestone-
 ### Install the following on both machines:
 > Files provided on code page of this repository under required packages. This was to prevent connecting highside to the internet.
 
+> It's worth noting that if Highside needs to be updated in the future, proper security protocol would require using a CD-R or DVD-R to move data upstream, then destroy the disc after single use.
+
 * udpcast, which is the tool used to transfer files through the diode
 * Python 2
 
